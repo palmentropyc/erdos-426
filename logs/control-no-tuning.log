@@ -1,0 +1,5 @@
+k = 3:      n   lambda       t       a    E L'   n*P(deg > D)   stabiliser term   (times x0)
+            100   3.3987   0.000      236  1.7232     0.1132        1.5705          4.7661
+            300   2.4244   0.000      757  1.2197     0.1080        0.5449          1.8403
+           1000   2.6354   0.000     2711  1.3188     0.1006        0.2674          0.9939
+FAILED: the truncated mean is not close to 1

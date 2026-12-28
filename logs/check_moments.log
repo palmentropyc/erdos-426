@@ -1,0 +1,8 @@
+(B) n=5 k=3 a=2 b=1 D=4: E L' = 984/125, (3) and (4) hold exactly
+(B) n=5 k=3 a=3 b=2 D=4: E L' = 33/25, (3) and (4) hold exactly
+(B) n=5 k=3 a=3 b=2 D=5: E L' = 147/50, (3) and (4) hold exactly
+(B) n=5 k=3 a=2 b=3 D=3: E L' = 84/125, (3) and (4) hold exactly
+(C) n=5 k=3: Lemma 2 holds in all cases; the bound is below 1 in 2338 of them
+(A) n=6 k=3 a=4 b=5: mean 1.4062, P(X=1) = 72720/2^20 = 0.0694, at least 101 unique subhypergraphs
+(A) n=6 k=3 a=3 b=6: mean 1.4062, P(X=1) = 49680/2^20 = 0.0474, at least 69 unique subhypergraphs
+OK check_moments

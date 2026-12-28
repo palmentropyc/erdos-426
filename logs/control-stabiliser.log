@@ -1,0 +1,8 @@
+Lemma 6: n=5 k=3, 11 permutations up to conjugation, 77 cases, largest mean/bound 1.0000
+Lemma 6: n=6 k=3, 18 permutations up to conjugation, 126 cases, largest mean/bound 0.8797
+Lemma 6: n=6 k=4, 51 permutations up to conjugation, 255 cases, largest mean/bound 0.8208
+Lemma 6: n=7 k=4, 89 permutations up to conjugation, 445 cases, largest mean/bound 0.9350
+Corollary 7: n=5 k=3, 11 permutations up to conjugation
+Corollary 7: n=6 k=3, 18 permutations up to conjugation
+Corollary 7: n=7 k=3, 29 permutations up to conjugation
+FAILED: Corollary 7(a): |Fix in L|, not in the stabiliser
