@@ -8,7 +8,7 @@ Shu, Wu, Xue, arXiv 2606.02546 (1 June 2026), concluding remarks: the optimal co
 - arXiv 2410.16233: only the abstract.
 - ToskElCalcetin/erdos-lean, problems/Erdos426/README.md and HypergraphUpperBound/README.md (as of 28 December 2026, 07:46).
 - Not opened: Fox, Kwan, Sauermann, arXiv 1905.12142 (credited by 8gyk32 for its Lemma 3.4 and for exposure in two rounds; quoted from the README of 8gyk32).
-- Not read: M. Christoph, doctoral thesis, ETH Zürich, December 2026, doi 10.3929/ethz-c-000811221 (the download did not finish). It may contain the graph paper; whether it says something on hypergraphs is open.
+- M. Christoph, doctoral thesis, ETH Zürich, 2026, doi 10.3929/ethz-c-000811221: full text searched and contents read on 28 December 2026. It does not treat unique subgraphs or subhypergraphs; the paper with Bradač appears only in the list of publications.
 - Not opened: Barbour, Holst, Janson, Poisson Approximation (the case that is used is proved in PROOF.md); Hoeffding 1963.
 
 ## Submissions of others on erdosproblemaday.com for 426 (list of 28 December 2026)
