@@ -12,7 +12,7 @@ A k-graph is a k-uniform hypergraph. G is a *unique subhypergraph* of H if H con
 
 **Theorem 1.** For every fixed k ≥ 3, liminf f_k(n) ≥ 1/e. Together with [T], lim f_k(n) = 1/e for every k ≥ 3.
 
-So the limit exists and does not depend on k.
+So the limit exists and does not depend on k. *On the rate.* I have not worked out an explicit error term. The largest error that I see in the proof is the term C/x₀ in Section 4 (I), where x₀ = (2 ln M)^(1/2) is of order (ln n)^(1/2); so the proof gives nothing better than an error of order 1/√(ln n).
 
 **Where the difficulty was.** Let H be the complete k-graph minus a set F of m edges, and let G be a uniformly random k-graph on n vertices. The number X of embeddings of G in H has mean λ = n!·2^(−m). This is true for every H, so the mean can only be changed by factors of 2, and X with a Poisson distribution of mean λ has P(X = 1) = λe^(−λ) < 1/e when λ ≠ 1. The idea here: put some of the edges of F on a common (k−2)-set so that a constant fraction of the mean comes from rare events. Then X is close to a Poisson variable whose mean is smaller than λ, and by the number a of these edges this smaller mean can be tuned to 1.
 
@@ -164,7 +164,7 @@ E_F[2^(I_τ) θ(I₁)] ≤ (1+o(1)) exp(a²/ℓ)·(C/x₀) exp(−(x₀−2t)²/
 
 By (1), a²/ℓ − (x₀−2t)²/2 = (x₀−t)² − (x₀−2t)²/2 + o(1) = x₀²/2 − t² + o(1), and exp(x₀²/2) = M. (The two terms with x₀² in the exponent leave exactly ln M: this is why x₀ = (2 ln M)^(1/2) is the right place to truncate.) So the right side is at most CM/x₀ + o(1). The fraction of St in S_n is 1/M. So these τ contribute at most C/x₀ + o(1) = o(1) to E_F Z.
 
-*τ ∈ St, n^(1/3) < u ≤ n^(1/2).* Now aφ₁ ≤ aCn/ℓ ≤ C(ln n)^(1/2), so by Corollary 7(c) E_F 2^(I_τ) ≤ n^C. The probability of u > n^(1/3) is small: τ then has at least r = ⌈n^(1/3)/κ⌉ cycles of length at most κ. The expected number of r-element sets of such cycles is at most (1 + 1/2 + … + 1/κ)^r/r!, which is at most exp(−n^(1/3)) for large n. So the contribution is o(1).
+*τ ∈ St, n^(1/3) < u ≤ n^(1/2).* Now aφ₁ ≤ aCn/ℓ ≤ C(ln n)^(1/2), so by Corollary 7(c) E_F 2^(I_τ) ≤ n^C. The probability of u > n^(1/3) is small: τ then has at least r = ⌈n^(1/3)/κ⌉ cycles of length at most κ. The expected number of r-element sets of such cycles is at most (1 + 1/2 + … + 1/κ)^r/r!, which is at most exp(−n^(1/3)) for large n. (Here "large" means very large: for κ = 4 the last inequality holds from about n = 2·10⁹ on. The theorem is asymptotic and nothing is claimed for small n.) So the contribution is o(1).
 
 **(II) Permutations with u > n^(1/2) and h < n^(1/2)/2.** As above, |Fix| ≤ C(n^(k/2) + n^(k−1)) and bφ₂ ≤ C ln n; and aφ₁ ≤ a·C·n/ℓ ≤ C(ln n)^(1/2). So E_F 2^(I_τ) ≤ n^C. Such a τ has at least n^(1/2)/(2κ) cycles of length between 2 and κ, and as above the probability is at most exp(−n^(1/2)) for large n, because r! ≥ (r/e)^r with r ≥ n^(1/2)/(2κ). The contribution to E_F(Y + Z) is o(1), since θ ≤ 1.
 
